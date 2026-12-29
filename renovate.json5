@@ -32,5 +32,5 @@
   semanticCommits: "enabled",
   separateMajorMinor: false,
   timezone: "Asia/Tokyo",
-  reviewers: ["yuma-shin"],
+  reviewers: ["snackbuns"],
 }
